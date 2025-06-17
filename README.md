@@ -68,13 +68,6 @@ I enjoy working on **AI/ML, NLP, Deep Learning, and Algorithmic Optimization**. 
 
 ---
 
-## 🚀 Featured Projects  
-
-- **Yatra Sarthi** – AI-Powered Travel Assistant leveraging **Meta LLaMA-8B & GROQ API**.  
-- **Diet Mate** – A personalized nutrition assistant powered by **ML & DL**.  
-- **Sentiment Analysis** – Achieved **96.58% accuracy** using NLP and Deep Learning.  
-
----
 
 ## 📌 Let's Connect  
 <p align="center">
