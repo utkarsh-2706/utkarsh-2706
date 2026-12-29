@@ -1,92 +1,75 @@
-<h1 align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Times+New+Roman&size=30&pause=1000&center=true&vCenter=true&width=435&lines=Hey+There!+%F0%9F%91%8B;I'm+Utkarsh+Sharma;Problem+Solver+%26+AI+Enthusiast!">
-  </a>
-</h1>
+# Hi, I'm Utkarsh Sharma 👋
 
-<p align='center'>
-  <a href="https://www.linkedin.com/in/utkarsh-sharma-53b77b243/">
-    <img height="30" src="https://raw.githubusercontent.com/8bithemant/8bithemant/master/linkedin.png?raw=true">
-  </a>&nbsp;&nbsp;
-  <a href="https://x.com/utkarsh27_">
-    <img height="30" src="https://raw.githubusercontent.com/8bithemant/8bithemant/master/twitter.png?raw=true">
-  </a>&nbsp;&nbsp;
-  <a href="https://www.instagram.com/_utkarsh.sharma__/">
-    <img height="30" src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/Instagram.svg">
-  </a>&nbsp;&nbsp;
-</p>
+### Data Scientist – Generative AI | Agentic AI | Applied Machine Learning
 
-<h1 align="center">Utkarsh Sharma</h1>
+I'm a Data Scientist – Generative AI at **FloData Analytics**, with 1.5+ years of experience building production-oriented AI applications, intelligent automation systems, and agentic workflows.
+
+I enjoy solving real-world problems by combining machine learning, Generative AI, backend engineering, and data-driven approaches.
 
 ---
 
-## 🚀 About Me  
+### 🚀 What I Work On
 
-👨‍💻 **Pre-Final Year CSE Student** | **Problem Solver | AI-ML Enthusiast**  
-🏆 **Luminous Techno-X Finalist** | **Smart BU Hackathon (7th Place)**  
-⚡ **400+ DSA problems solved** | **Knight @Leetcode (1852+ rating)**  
-
-I enjoy working on **AI/ML, NLP, Deep Learning, and Algorithmic Optimization**. Whether it's designing intelligent systems or cracking coding challenges, I strive for **efficient & impactful solutions**.
-
----
-
-## 🔑 Key Skills  
-
-<p align="center">
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
-  <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
-  <img src="https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
-  <img src="https://img.shields.io/badge/LangChain-0A66C2?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
-  <img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" />
-  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" />
-  <img src="https://img.shields.io/badge/PowerPoint-B7472A?style=for-the-badge&logo=microsoft-powerpoint&logoColor=white" />
-  <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" />
-</p>
-
+- **Generative AI & Agentic Systems:** LLM applications, Agentic AI, Multi-Agent Systems, Tool Calling, Prompt Engineering.
+- **Retrieval & Knowledge Systems:** RAG architectures, Hybrid Search, Embeddings, BM25, Reranking, Vector Databases.
+- **Machine Learning & NLP:** Predictive Modelling, Classification, Regression, Forecasting, NLP, Model Evaluation.
+- **Backend & AI Engineering:** Python, FastAPI, REST APIs, LangChain, LangGraph.
+- **Cloud & Infrastructure:** AWS Bedrock, AWS S3, Docker, Redis, CI/CD.
+- **Databases:** PostgreSQL, MySQL, MongoDB, Pinecone.
 
 ---
 
-### 🔥 What I Do  
+### 💼 Professional Experience
 
-- 💡 **AI & ML Development** – Building intelligent systems for **real-world applications**.  
-- 🏆 **Hackathon Finalist** – **Luminous Techno-X Finalist 2024**, **Smart BU Hackathon 2024 (7th Place)**.  
-- 🛠️ **Tech Stack** – Python, C++, TensorFlow, LangChain, Flask, Streamlit, SQL, AWS.  
-- ⚡ **Problem-Solving & DSA** – **Knight @Leetcode (1852+ rating)** | **400+ problems solved in C++**.  
-- 💼 **Industry Experience** – **Data Science Intern at Coincent.ai**, optimizing predictive models with 85%+ accuracy.  
+**Data Scientist – Generative AI | FloData Analytics**  
+*January 2026 – Present*
 
----
+- Building AI-powered enterprise solutions and intelligent workflow automation systems.
+- Developing document intelligence pipelines for automated extraction, validation, and compliance workflows.
+- Working on agentic AI utilities and tool-calling workflows for business process automation.
+- Developing privacy-focused AI applications, including offline meeting intelligence and Voice AI solutions.
 
-## 📊 DSA & Competitive Programming  
+**Data Science Intern – Generative AI | FloData Analytics**  
+*July 2025 – December 2025*
 
-🏅 **LeetCode Profile** – [LeetCode](https://leetcode.com/u/utkarshsharma27/)  
-⚡ **Codolio Profile** – [Codolio](https://codolio.com/profile/utkarsh27)  
-
----
-
-
-## 📌 Let's Connect  
-<p align="center">
-  <a href="https://www.linkedin.com/in/utkarsh-sharma-53b77b243/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
-  </a>
-  <a href="https://www.instagram.com/_utkarsh.sharma__/">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white">
-  </a>
-</p>  
-
-💬 **Open to collaborations in AI/ML, problem-solving challenges, and coding discussions!**  
-📩 **Feel free to reach out!** 🚀  
+- Developed LLM-powered document intelligence and employee onboarding solutions.
+- Built RAG-based enterprise assistants using vector search and structured database querying.
+- Worked on OCR, NLP, information extraction, and LLM integration.
 
 ---
 
-## 📊 GitHub Stats  
+### 🛠️ Featured Projects
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=utkarsh-2706&layout=compact&theme=radical">
-  <img src="https://github-readme-stats.vercel.app/api?username=utkarsh-2706&show_icons=true&theme=radical">
-</p>
+| Project | Description | Technologies |
+|---|---|---|
+| [Text-to-SQL AI Agent](https://github.com/utkarsh-2706/Text-to-SQL-Ai-Agent) | Agentic system that converts natural language into SQL queries with schema-aware retrieval and validation. | Python, LangGraph, PostgreSQL, AWS Bedrock |
+| [Medical Consulting Chatbot](https://github.com/utkarsh-2706/GenAI-Medical-ChatBot) | RAG-based conversational application for medical information retrieval. | Python, LangChain, RAG, LLMs |
+| [Tesla Stock Prediction](https://github.com/utkarsh-2706/Tesla-STock-Prediction-Time-Series-) | Time-series analysis and forecasting of Tesla stock prices. | Python, Pandas, Scikit-learn |
+| [Solar Rooftop Segmentation](https://github.com/utkarsh-2706/AI-rooftop-segmentation-for-Solar-Panels) | Computer vision project for rooftop segmentation and solar panel analysis. | Python, Deep Learning, Computer Vision |
+
+---
+
+### 🏆 Achievements
+
+- **Knight** on LeetCode – Rating: 1852.
+- Solved **400+ DSA problems**.
+- **Top 10 Finalist** – Luminous Techno-X, among 45,000+ participants.
+- **Finalist** – TBO Voyage Hackathon.
+
+---
+
+### 🎓 Education
+
+**B.Tech – Computer Science & Engineering**  
+Bennett University | 2022 – 2026  
+CGPA: 8.51/10
+
+---
+
+### 🤝 Let's Connect
+
+- **LinkedIn:** [Connect with me](YOUR_LINKEDIN_URL)
+- **GitHub:** [github.com/utkarsh-2706](https://github.com/utkarsh-2706)
+- **Email:** sharmautkarsh2706@gmail.com
+
+*Always interested in building impactful AI solutions and exploring challenging engineering problems.*
